@@ -475,7 +475,7 @@ export default function Home() {
             <div className="hero-status"><span className="status-pulse" /> Currently building Kyrqen</div>
             <h1>I build useful things <span>for real people.</span></h1>
             <p className="hero-copy">
-              I&apos;m Koglesh R. Murugan, a Form 4 Science stream student in Negeri Sembilan, Malaysia. I study Physics, Chemistry, Additional Mathematics and Computer Science. Alongside school, I build web app prototypes and make videos about self-improvement through AERO.
+              I&apos;m Koglesh R. Murugan, a Form 4 Science stream student in Negeri Sembilan, Malaysia, and an aspiring lawyer. I study Physics, Chemistry, Additional Mathematics and Computer Science. Alongside school, I build web app prototypes and make self-improvement videos through AERO.
             </p>
             <div className="hero-bottom">
               <div className="hero-actions">
