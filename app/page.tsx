@@ -459,7 +459,6 @@ export default function Home() {
             <span>Koglesh</span>
           </a>
           <nav className="site-nav" aria-label="Main navigation">
-            <a href="#direction">Direction</a>
             <a href="#work">Work</a>
             <a href="#about">About</a>
             <a href="#build-log">Build Log</a>
@@ -472,21 +471,21 @@ export default function Home() {
       <div id="top" className="site-shell">
         <section className="hero">
           <div className="hero-main">
-            <p className="eyebrow"><span className="availability-dot" /> Student based in Malaysia · law and technology</p>
-            <div className="hero-status"><span className="status-pulse" /> Long-term direction: Law &amp; Technology</div>
-            <h1>I&apos;m drawn to law <span>and digital evidence.</span></h1>
+            <p className="eyebrow"><span className="availability-dot" /> Student developer based in Malaysia</p>
+            <div className="hero-status"><span className="status-pulse" /> Currently building Kyrqen</div>
+            <h1>I build useful things <span>for real people.</span></h1>
             <p className="hero-copy">
-              I&apos;m Koglesh R. Murugan, a student at SMK Desa Cempaka in Negeri Sembilan, preparing for SPM 2027. My long-term goal is to study law, with a particular interest in criminal justice. Building software has taught me to ask where information comes from, how records are handled and when a system can be wrong. I want to carry that way of thinking into law, especially digital evidence and cybercrime.
+              I&apos;m Koglesh R. Murugan, a Form 4 Science stream student in Negeri Sembilan, Malaysia. I study Physics, Chemistry, Additional Mathematics and Computer Science. Alongside school, I build web app prototypes and make videos about self-improvement through AERO.
             </p>
             <div className="hero-bottom">
               <div className="hero-actions">
-                <a className="button button-primary" href="#direction">Career direction <ExternalArrow /></a>
+                <a className="button button-primary" href="#work">Explore my projects <ExternalArrow /></a>
                 <a className="text-link" href="https://github.com/kogleshofficial-hub" target="_blank" rel="noreferrer noopener">
                   GitHub <ExternalArrow />
                 </a>
               </div>
               <div className="stack-focus">
-                <span className="stack-focus-label">Technical background</span>
+                <span className="stack-focus-label">Tools I have used</span>
                 <div className="stack-focus-items">
                   {["Next.js", "TypeScript", "PostgreSQL", "Supabase", "Product Design"].map((item) => (
                     <span key={item}>{item}</span>
@@ -510,41 +509,21 @@ export default function Home() {
             <figcaption className="hero-portrait-caption">
               <div className="hero-portrait-identity">
                 <strong>Koglesh R. Murugan</strong>
-                <span>Aspiring lawyer · technology background</span>
+                <span>Student developer · Malaysia</span>
               </div>
-              <a href="#direction" className="hero-portrait-link">
-                Career direction <ExternalArrow />
+              <a href="https://kryqen.vercel.app/" target="_blank" rel="noreferrer noopener" className="hero-portrait-link">
+                Building Kyrqen <ExternalArrow />
               </a>
             </figcaption>
           </figure>
         </section>
 
-        <section id="direction" className="page-section direction-section">
-          <div className="section-heading">
-            <div>
-              <p className="section-kicker">A longer-term goal</p>
-              <h2>Where I want to go</h2>
-              <p className="section-intro">My goal is to become a lawyer, build a strong foundation in criminal law and understand how technology is changing evidence, privacy and justice.</p>
-            </div>
-            <span className="section-count">A plan in progress</span>
-          </div>
-          <div className="more-projects-grid direction-grid">
-            <article className="more-project-card"><div className="more-project-top"><h4>Finish SPM</h4></div><span className="more-project-stack">2026–2027 · Current focus</span><p>My immediate priority is SPM 2027. I want to protect strong results in my best subjects while bringing Physics, Chemistry and Additional Mathematics to a safe pass.</p></article>
-            <article className="more-project-card"><div className="more-project-top"><h4>Pre-university</h4></div><span className="more-project-stack">2028–2029 · Planned</span><p>My first choice is MMU&apos;s one-year Foundation in Law in Melaka. I am keeping STPM, Matriculation and suitable Asasi routes open, including possible pathways to UKM.</p></article>
-            <article className="more-project-card"><div className="more-project-top"><h4>Law degree</h4></div><span className="more-project-stack">2029–2033 · Target</span><p>I hope to study for an LL.B (Hons.) at MMU or UKM. Before choosing, I will check the exact programme&apos;s professional recognition and Malaysian eligibility, including CLP exemption.</p></article>
-            <article className="more-project-card"><div className="more-project-top"><h4>Postgraduate study</h4></div><span className="more-project-stack">2033–2034 · UK ambition</span><p>I aim to pursue a one-year Master of Laws (LL.M) in the United Kingdom, deepen my legal knowledge and build international academic and professional connections.</p></article>
-            <article className="more-project-card"><div className="more-project-top"><h4>International legal career</h4></div><span className="more-project-stack">2034 onward · Long-term aim</span><p>I hope to build a legal career in the UK and, if eligible, work towards long-term settlement. My interests include criminal law, cybercrime, digital evidence, commercial law and data privacy. UK professional qualification and immigration routes are separate steps that will need to be checked under the rules in force at the time.</p></article>
-            <article className="more-project-card"><div className="more-project-top"><h4>Malaysia pathway</h4></div><span className="more-project-stack">Alternative route</span><p>If I return to Malaysia, I want to follow an eligible route to admission to the Malaysian Bar and work towards criminal defence, with an interest in cybercrime, white-collar crime and digital evidence.</p></article>
-          </div>
-          <p className="direction-note">Beyond a job title, I want to become someone who handles facts carefully, explains difficult issues clearly, is honest about uncertainty and treats the people affected by legal decisions fairly. These are goals I am working towards, not qualifications or outcomes I have already secured.</p>
-        </section>
-
         <section id="work" className="page-section work-section">
           <div className="section-heading">
             <div>
-              <p className="section-kicker">Technical background</p>
+              <p className="section-kicker">Selected work</p>
               <h2>Projects</h2>
-              <p className="section-intro">These projects are part of my technical background. Building them has made me think about how digital information is collected, checked, stored and presented — questions that also interest me in law.</p>
+              <p className="section-intro">Products and experiments I&apos;ve been building, with a look at how each one works.</p>
             </div>
             <span className="section-count">06 featured projects</span>
           </div>
@@ -581,9 +560,9 @@ export default function Home() {
           <div className="section-heading">
             <div>
               <p className="section-kicker">A little more about me</p>
-              <h2>Beyond the screen</h2>
+              <h2>About Me</h2>
               <p className="section-intro">
-                My interests go beyond technology. Taekwondo and AERO have taught me about discipline, consistency and communicating ideas. Law is the direction I am now preparing for.
+                I’m a student in Malaysia with a long-term goal of becoming a lawyer. I’m particularly interested in criminal law, cybercrime and digital evidence, and in how technology affects the way facts are investigated and presented. I still enjoy building software, but I see that experience as a useful perspective I can bring to law rather than the career I’m aiming for. Outside school, I train in Taekwondo and run AERO, my self-improvement YouTube project.
               </p>
             </div>
           </div>
@@ -642,9 +621,9 @@ export default function Home() {
           <div className="contact-panel">
             <div>
               <p className="section-kicker">Contact</p>
-              <h2>Have something worth discussing?</h2>
+              <h2>Have something worth building?</h2>
               <p className="contact-copy">
-                I welcome thoughtful conversations about law, technology, learning and interesting problems. I am a student, still learning, and open to hearing different perspectives.
+                I&apos;m open to thoughtful conversations about products, software, and interesting problems.
               </p>
             </div>
             <div className="contact-actions">
