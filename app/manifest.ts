@@ -2,14 +2,14 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Koglesh R. Murugan — Law & Technology",
+    name: "Koglesh R. Murugan — Portfolio",
     short_name: "Koglesh",
     description:
-      "Student profile and technical portfolio documenting an intended path into law, with interests in criminal justice, digital evidence and technology.",
+      "Portfolio of Koglesh R. Murugan — software, AI products, digital experiences, and creative work.",
     start_url: "/",
     display: "standalone",
-    background_color: "#0b0b0c",
-    theme_color: "#0b0b0c",
+    background_color: "#050505",
+    theme_color: "#050505",
     icons: [
       {
         src: "/favicon.ico",
