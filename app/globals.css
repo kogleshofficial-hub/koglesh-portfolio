@@ -2164,3 +2164,14 @@ a:hover .external-arrow {
     border-color: #d8d8d8 !important;
   }
 }
+
+
+.direction-note {
+  max-width: 850px;
+  margin: 23px 0 0;
+  border-left: 2px solid rgba(216, 121, 104, 0.55);
+  padding: 4px 0 4px 15px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.85;
+}
