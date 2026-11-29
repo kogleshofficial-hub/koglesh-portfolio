@@ -4,7 +4,7 @@ import { PrintButton } from "@/components/site-chrome";
 
 export const metadata: Metadata = {
   title: "Résumé",
-  description: "Student résumé for Koglesh R. Murugan, preparing for SPM 2027 with a long-term goal of studying law and interests in criminal justice and digital evidence.",
+  description: "Printable project résumé for Koglesh R. Murugan — independent student developer and product builder in Malaysia.",
   alternates: { canonical: "/resume" },
   robots: { index: true, follow: true }
 };
@@ -62,7 +62,7 @@ export default function ResumePage() {
         <header className="border-b border-white/10 pb-7 sm:pb-9">
           <p className="section-kicker">Résumé / Student profile</p>
           <h1 className="mt-4 text-4xl font-semibold tracking-[-0.075em] text-[#f2f0ed] sm:text-5xl">Koglesh R. Murugan</h1>
-          <p className="mt-3 text-sm text-white/65 sm:text-base">Student · Aspiring law student · Law and technology interests</p>
+          <p className="mt-3 text-sm text-white/65 sm:text-base">Student · Software projects · Malaysia</p>
           <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-xs text-white/65">
             <a className="underline decoration-[#d87968] underline-offset-4 hover:text-white" href="mailto:koglesh.official@gmail.com">koglesh.official@gmail.com</a>
             <a className="underline decoration-[#d87968] underline-offset-4 hover:text-white" href="https://koglesh-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">Portfolio</a>
@@ -74,7 +74,7 @@ export default function ResumePage() {
 
         <section className={sectionClass}>
           <h2 className={headingClass}>Profile</h2>
-          <p className={paragraphClass}>I am a Form 4 Science stream student at Sekolah Menengah Kebangsaan Desa Cempaka in Negeri Sembilan, Malaysia, preparing for SPM 2027. My long-term goal is to study law, with particular interests in criminal justice, cybercrime and digital evidence. My independent software projects have given me a technical perspective on how digital records, data and information systems work. I am a student exploring this direction, not a qualified legal professional.</p>
+          <p className={paragraphClass}>I am a Form 4 Science stream student at Sekolah Menengah Kebangsaan Desa Cempaka in Negeri Sembilan, Malaysia. My subjects include Physics, Chemistry, Additional Mathematics and Computer Science. I explore ideas through early software prototypes and creative projects. I am still strengthening my programming fundamentals so I can understand, test and maintain more of my own code.</p>
         </section>
 
         <section className={sectionClass}>
@@ -107,12 +107,12 @@ export default function ResumePage() {
         </section>
 
         <section className={sectionClass}>
-          <h2 className={headingClass}>Technical background</h2>
+          <h2 className={headingClass}>Tools used in projects</h2>
           <div className="space-y-3 text-sm leading-7 text-white/65">
             <p><strong className="font-medium text-white">Web technologies:</strong> React, Next.js, TypeScript, JavaScript and Tailwind CSS.</p>
             <p><strong className="font-medium text-white">Data and services:</strong> Supabase, PostgreSQL, Appwrite and Zod.</p>
             <p><strong className="font-medium text-white">Workflow:</strong> Git, GitHub, Vercel and version control.</p>
-            <p className="text-xs leading-6 text-white/45">These are tools I have used across my projects, not a claim of professional proficiency. I see this technical experience as a supporting strength for my future legal interests, particularly digital evidence and technology-related issues.</p>
+            <p className="text-xs leading-6 text-white/45">These are tools I have used across my projects, not a claim of independent proficiency. I am working through the fundamentals so I can understand, debug and maintain my code myself.</p>
           </div>
         </section>
 
@@ -168,11 +168,9 @@ export default function ResumePage() {
         </section>
 
         <section className="py-7 sm:py-8">
-          <h2 className={headingClass}>Career direction</h2>
+          <h2 className={headingClass}>Study goals</h2>
           <div className="space-y-3 text-sm leading-7 text-white/65">
-            <p>My immediate priority is SPM 2027. After receiving my results in May 2028, my first-choice pre-university route is MMU&apos;s one-year Foundation in Law, while keeping STPM, Matriculation and suitable Asasi options open.</p>
-            <p>I am aiming for an LL.B (Hons.) at MMU or UKM, subject to confirming the exact programme&apos;s recognition and professional eligibility. I then hope to pursue a one-year LL.M in the UK around 2033–2034. My long-term ambition is an international legal career, with criminal law as my core interest and cybercrime, digital evidence, commercial law and data privacy as areas I want to understand more deeply.</p>
-            <p>A Malaysian practice route remains an alternative if I return, subject to the applicable degree recognition, pupillage or chambering and admission requirements. These are future plans, not secured admissions or qualifications.</p>
+            <p>My next academic milestone is SPM 2027. I hope to study Computer Science or an AI-related subject through a fully funded scholarship. The United States is my first-choice destination, and I am also researching Australia.</p>
           </div>
         </section>
 
