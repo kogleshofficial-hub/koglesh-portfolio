@@ -512,8 +512,8 @@ export default function Home() {
                 <strong>Koglesh R. Murugan</strong>
                 <span>Aspiring lawyer · technology background</span>
               </div>
-              <a href="https://kryqen.vercel.app/" target="_blank" rel="noreferrer noopener" className="hero-portrait-link">
-                Law + technology <ExternalArrow />
+              <a href="#direction" className="hero-portrait-link">
+                Career direction <ExternalArrow />
               </a>
             </figcaption>
           </figure>
