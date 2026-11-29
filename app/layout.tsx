@@ -9,22 +9,22 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "Koglesh R. Murugan | Student Developer", template: "%s | Koglesh R. Murugan" },
-  description: "Portfolio of Koglesh R. Murugan, a student developer in Malaysia. Explore web apps, practical tools, and experiments built around real problems.",
-  keywords: ["Koglesh R. Murugan", "Koglesh Murugan", "web developer", "software developer", "product builder", "AI builder", "developer portfolio", "Malaysia developer", "GRIDPULSE", "MIRROR", "GRIDPULSE", "PACE", "SYNAPSE", "QueueWise", "BeforeYouGo", "FoodLoop", "One Next Step", "Truth Checker", "AERO", "Java"],
+  title: { default: "Koglesh R. Murugan | Law, Technology & Digital Evidence", template: "%s | Koglesh R. Murugan" },
+  description: "Student in Malaysia preparing for SPM 2027, with a long-term goal of studying law. Interested in criminal justice, digital evidence, cybercrime and the role of technology in legal work.",
+  keywords: ["Koglesh R. Murugan", "Koglesh Murugan", "aspiring lawyer", "aspiring law student", "law and technology", "criminal justice", "criminal law", "cybercrime", "digital evidence", "data privacy", "Malaysia student", "SPM 2027", "full-stack projects", "web development", "GRIDPULSE", "MIRROR", "PACE", "SYNAPSE", "QueueWise", "BeforeYouGo", "FoodLoop", "Truth Checker", "AERO"],
   authors: [{ name: "Koglesh R. Murugan", url: siteUrl }],
   creator: "Koglesh R. Murugan",
   publisher: "Koglesh R. Murugan",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Koglesh R. Murugan | Student Developer",
-    description: "Web apps, practical tools, and personal projects by Koglesh R. Murugan, a student developer in Malaysia. Explore GRIDPULSE, QueueWise, BeforeYouGo, FoodLoop and more.",
+    title: "Koglesh R. Murugan | Law, Technology & Digital Evidence",
+    description: "A student in Malaysia preparing for SPM 2027, exploring criminal justice, digital evidence and the relationship between law and technology.",
     type: "website",
     locale: "en_US",
     siteName: "Koglesh R. Murugan",
     url: siteUrl,
   },
-  twitter: { card: "summary_large_image", title: "Koglesh R. Murugan | Student Developer", description: "Real products, AI experiences and creative work by Koglesh R. Murugan." },
+  twitter: { card: "summary_large_image", title: "Koglesh R. Murugan | Law & Technology", description: "A student in Malaysia preparing for a future in law, with a technical background and an interest in digital evidence." },
   icons: { icon: "/favicon.ico" },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   verification: { google: "LI6z3Avdq6RsVP2faZ6nlhcbRwvnMIdjJkrSBygvnZM" },
@@ -35,10 +35,9 @@ const personJsonLd = {
   "@id": `${siteUrl}/#person`,
   name: "Koglesh R. Murugan",
   url: siteUrl,
-  jobTitle: "Developer, Builder & Creator",
-  description: "Student developer in Malaysia building web apps, practical tools, and personal projects.",
+  description: "Student in Malaysia preparing for SPM 2027, with a long-term goal of studying law. Interested in criminal justice, cybercrime and digital evidence, with a self-directed technical background from software projects.",
   sameAs: ["https://github.com/kogleshofficial-hub", "https://www.linkedin.com/in/koglesh-r-murugan-020450430/", "https://www.youtube.com/@ItsAero_Official"],
-  knowsAbout: ["Web development", "Artificial intelligence", "Product design", "User interface design", "Software development", "Supabase", "PostgreSQL", "Next.js", "Azure", "Content creation"],
+  knowsAbout: ["Law and technology (study interest)", "Criminal justice (study interest)", "Digital evidence (study interest)", "Cybercrime (study interest)", "Data privacy (study interest)", "Web development", "Digital systems", "Source verification", "PostgreSQL", "Next.js", "Content creation"],
 };
 
 const portfolioProjects = [
@@ -54,7 +53,7 @@ const portfolioProjects = [
   { "@type": "CreativeWork", name: "AERO", url: "https://www.youtube.com/@ItsAero_Official", description: "A YouTube channel for challenges, experiments, and documenting progress." },
 ];
 
-const websiteJsonLd = { "@type": "WebSite", "@id": `${siteUrl}/#website`, url: siteUrl, name: "Koglesh R. Murugan", description: "Portfolio of Koglesh R. Murugan, a student developer in Malaysia.", publisher: { "@id": `${siteUrl}/#person` }, inLanguage: "en" };
+const websiteJsonLd = { "@type": "WebSite", "@id": `${siteUrl}/#website`, url: siteUrl, name: "Koglesh R. Murugan", description: "Student profile and technical portfolio documenting an intended path into law, with interests in criminal justice, digital evidence and technology.", publisher: { "@id": `${siteUrl}/#person` }, inLanguage: "en" };
 const graphJsonLd = { "@context": "https://schema.org", "@graph": [personJsonLd, websiteJsonLd, ...portfolioProjects] };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
