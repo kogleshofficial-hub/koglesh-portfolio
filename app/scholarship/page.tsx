@@ -5,11 +5,11 @@ import type { ReactNode } from "react";
 export const metadata: Metadata = {
   title: "Scholarship Profile",
   description:
-    "Student in Malaysia preparing for SPM 2027, with a long-term goal of studying law. This profile covers education, technical projects and co-curricular activities.",
+    "Koglesh R. Murugan is a Form 4 Science stream student in Negeri Sembilan, Malaysia. This page covers his education, projects and activities.",
   alternates: { canonical: "/scholarship" },
   openGraph: {
     title: "Koglesh R. Murugan | Scholarship Profile",
-    description: "Academic profile, a planned route into law, technical projects and co-curricular activities.",
+    description: "Student profile, school results, projects and co-curricular activities.",
     url: "https://koglesh-portfolio.vercel.app/scholarship",
     type: "profile",
   },
@@ -126,7 +126,6 @@ export default function ScholarshipPage() {
             <span>Koglesh</span>
           </Link>
           <nav aria-label="Page navigation" className="site-nav">
-            <a href="#direction" className="hover:text-white">Direction</a>
             <a href="#education" className="hover:text-white">Education</a>
             <a href="#projects" className="hover:text-white">Projects</a>
             <a href="#activities" className="hover:text-white">Activities</a>
@@ -139,12 +138,12 @@ export default function ScholarshipPage() {
 
       <div className="mx-auto max-w-4xl px-5 sm:px-8">
         <section className="border-b border-white/10 py-12 sm:py-16">
-          <p className="section-kicker">Student profile · preparing for SPM 2027 · Malaysia</p>
+          <p className="section-kicker">Form 4 Science stream student · Negeri Sembilan, Malaysia</p>
           <h1 className="mt-4 text-5xl font-semibold tracking-[-0.075em] leading-[0.98] text-[#f2f0ed] sm:text-6xl">
             Koglesh R. Murugan
           </h1>
           <p className="mt-5 max-w-3xl text-base leading-7 text-[#a09c98]">
-            I am preparing for SPM 2027 at SMK Desa Cempaka in Negeri Sembilan. My long-term goal is to study law and build an international legal career, with a particular interest in criminal justice, cybercrime and digital evidence. My software projects give me a technical perspective on how digital records and information systems work.
+            I study Physics, Chemistry, Additional Mathematics and Computer Science. Outside school, I build web projects and run AERO, a YouTube channel about self-improvement and psychology. I am preparing for SPM in 2027 and working on my programming fundamentals.
           </p>
           <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
             <ExternalLink href="https://github.com/kogleshofficial-hub">GitHub</ExternalLink>
@@ -157,14 +156,14 @@ export default function ScholarshipPage() {
           <SectionHeading>About</SectionHeading>
           <div className="max-w-3xl space-y-4 text-sm leading-7 text-[#a09c98] sm:text-base">
             <p>
-              I first became interested in technology by making websites and trying to turn ideas into tools people could use. That experience taught me to break problems into steps and pay attention to how information moves through a system.
+              I started making websites because I wanted to understand how an idea could become something people could use. I have learned by trying things, reading documentation and working through problems as they come up.
             </p>
             <p>
-              My career direction has changed: I am now preparing for a future in law rather than aiming for a software engineering career. I am especially interested in criminal justice, cybercrime and digital evidence. I do not have legal qualifications yet; I am learning about the field while completing school.
+              Publishing a project is only one step. A public link does not prove that a product has real users or has solved a problem at scale. I want to keep improving how I test my work, respond to feedback and maintain what I build.
             </p>
           </div>
           <p className="mt-5 max-w-3xl text-sm leading-7 text-[#a09c98]">
-            I still value the technical skills I have developed. I see them as a useful perspective for understanding digital records, metadata and technology-related issues, not as my intended profession.
+            When I build something, I try to start with a clear problem, keep the first version manageable and explain what it can and cannot do.
           </p>
         </section>
 
@@ -352,15 +351,11 @@ export default function ScholarshipPage() {
           </p>
         </section>
 
-        <section id="direction" className="py-10">
-          <SectionHeading>Career and study direction</SectionHeading>
+        <section id="plans" className="py-10">
+          <SectionHeading>Plans</SectionHeading>
           <div className="max-w-3xl space-y-4 text-sm leading-7 text-[#a09c98]">
-            <p>My long-term goal is to become a lawyer. Criminal law is my main interest, and I also want to understand cybercrime, digital evidence, white-collar crime and data privacy. I hope to use my technical background to understand digital information more carefully, while keeping law as my career direction.</p>
-            <p>After SPM 2027, with results expected in May 2028, my first choice is MMU&apos;s one-year Foundation in Law in Melaka. I will keep STPM, Matriculation and suitable Asasi pathways open, particularly for possible admission to UKM.</p>
-            <p>For my undergraduate degree, I am aiming for an LL.B (Hons.) at MMU or UKM around 2029–2033. I will check the exact programme&apos;s recognition, professional eligibility and CLP exemption status before making a decision.</p>
-            <p>After that, I hope to pursue a one-year LL.M in the United Kingdom around 2033–2034 and build an international legal career. A UK LL.M does not by itself qualify someone as a solicitor or barrister; professional qualification and immigration requirements are separate matters that I will need to verify under the rules in force at the time.</p>
-            <p>If I return to Malaysia, my alternative is to follow the eligible route to admission to the Malaysian Bar, complete the required pupillage or chambering and work towards criminal defence practice. Beyond a job title, I want to be careful with evidence, clear in my communication and fair to the people affected by legal decisions.</p>
-            <p>These are plans I am working towards, not admissions, qualifications, jobs or immigration outcomes I have already secured.</p>
+            <p>My next academic milestone is SPM in 2027. After that, I hope to study Computer Science or an AI-related subject through a fully funded scholarship. The United States is my first choice, and I am also researching Australia. These are goals I am working towards, not outcomes I have already secured.</p>
+            <p>I want to keep learning, make useful things and treat people with kindness. I know I still have a lot to learn.</p>
           </div>
           <div className="mt-6 flex flex-wrap gap-5">
             <a href="mailto:koglesh.official@gmail.com" className="text-sm font-medium text-[#d99a8d] underline decoration-[#d87968] underline-offset-4">Contact me</a>
