@@ -354,7 +354,7 @@ export default function ScholarshipPage() {
         <section id="plans" className="py-10">
           <SectionHeading>Plans</SectionHeading>
           <div className="max-w-3xl space-y-4 text-sm leading-7 text-[#a09c98]">
-            <p>My next academic milestone is SPM in 2027. After that, I hope to study Computer Science or an AI-related subject through a fully funded scholarship. The United States is my first choice, and I am also researching Australia. These are goals I am working towards, not outcomes I have already secured.</p>
+            <p>My next academic milestone is SPM in 2027. After that, I hope to study law and eventually qualify as a lawyer. I am especially interested in criminal law, cybercrime and digital evidence. I am still researching university pathways and scholarship opportunities in Malaysia and abroad. These are goals I am working towards, not outcomes I have already secured.</p>
             <p>I want to keep learning, make useful things and treat people with kindness. I know I still have a lot to learn.</p>
           </div>
           <div className="mt-6 flex flex-wrap gap-5">
