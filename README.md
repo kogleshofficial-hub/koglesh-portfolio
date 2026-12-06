@@ -6,6 +6,13 @@ Official portfolio and public project hub for **Koglesh R. Murugan** — buildin
 
 ## Featured work
 
+### VOWLY
+A small-squad habit-accountability app where members make daily promises, submit camera-captured check-ins, and invite squadmates to witness their progress. Image checks support upload integrity; a check-in does not independently confirm that a real-world habit happened.
+
+- **Live:** https://vowly-ochre.vercel.app/
+- **Source:** https://github.com/kogleshofficial-hub/vowly
+- **Stack:** Next.js · React · TypeScript · Supabase Auth · PostgreSQL · Private Storage · Vercel
+
 ### ⚡ PACE
 Academic workload, made realistic.
 

@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 
-type ProjectKind = "kyrqen" | "mirror" | "gridpulse" | "pace" | "foodloop" | "truth";
+type ProjectKind = "vowly" | "kyrqen" | "mirror" | "gridpulse" | "pace" | "foodloop" | "truth";
 type Project = {
   number: string;
   name: string;
@@ -19,6 +19,18 @@ type Project = {
 const projects: Project[] = [
   {
     number: "01",
+    name: "VOWLY",
+    category: "Habit accountability platform",
+    description:
+      "A small-squad habit-accountability app where members make daily promises, submit camera-captured check-ins, and invite squadmates to witness their progress. Private proof storage and peer vouching support shared accountability.",
+    stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Private Storage", "Vercel"],
+    live: "https://vowly-ochre.vercel.app/",
+    github: "https://github.com/kogleshofficial-hub/vowly",
+    kind: "vowly",
+    featured: true,
+  },
+  {
+    number: "02",
     name: "Kyrqen",
     category: "Freight workflow prototype",
     description:
@@ -27,10 +39,9 @@ const projects: Project[] = [
     live: "https://kryqen.vercel.app/",
     github: "https://github.com/kogleshofficial-hub/kyrqen",
     kind: "kyrqen",
-    featured: true,
   },
   {
-    number: "02",
+    number: "03",
     name: "MIRROR",
     category: "Simulation tool",
     description:
@@ -41,7 +52,7 @@ const projects: Project[] = [
     kind: "mirror",
   },
   {
-    number: "03",
+    number: "04",
     name: "GRIDPULSE",
     category: "Infrastructure project",
     description:
@@ -52,7 +63,7 @@ const projects: Project[] = [
     kind: "gridpulse",
   },
   {
-    number: "04",
+    number: "05",
     name: "PACE",
     category: "Study planner",
     description:
@@ -63,7 +74,7 @@ const projects: Project[] = [
     kind: "pace",
   },
   {
-    number: "05",
+    number: "06",
     name: "FoodLoop",
     category: "Food rescue",
     description:
@@ -74,7 +85,7 @@ const projects: Project[] = [
     kind: "foodloop",
   },
   {
-    number: "06",
+    number: "07",
     name: "Truth Checker",
     category: "Research tool",
     description:
@@ -125,6 +136,11 @@ const moreProjects = [
 ];
 
 const buildLog = [
+  {
+    date: "06 DEC 2026",
+    project: "VOWLY",
+    note: "Shipped a small-squad habit-accountability app with daily camera check-ins, private proof storage, and peer witnessing.",
+  },
   {
     date: "28 NOV 2026",
     project: "AERO-01",
@@ -331,6 +347,46 @@ function FoodLoopPreview() {
   );
 }
 
+function VowlyPreview() {
+  return (
+    <div className="preview-app preview-vowly">
+      <div className="vowly-preview-header">
+        <div className="vowly-preview-brand">
+          <span className="vowly-preview-mark">V</span>
+          <span>VOWLY</span>
+        </div>
+        <span className="vowly-preview-kicker">PROVE YOUR WORD</span>
+        <span className="vowly-preview-pill">SQUAD SPACE</span>
+      </div>
+      <div className="vowly-preview-intro">
+        <div>
+          <span className="mini-section-label">TODAY / YOUR COMMITMENT</span>
+          <strong>Keep the promise. Together.</strong>
+          <small>Daily check-ins, shared accountability.</small>
+        </div>
+        <span className="vowly-preview-private"><i /> PRIVATE BY DESIGN</span>
+      </div>
+      <div className="vowly-preview-flow">
+        <div className="vowly-preview-step">
+          <span>01 / COMMIT</span>
+          <b>Make a promise</b>
+          <small>Choose your daily commitment</small>
+        </div>
+        <div className="vowly-preview-step">
+          <span>02 / CHECK IN</span>
+          <b>Submit a frame</b>
+          <small>Capture a camera check-in</small>
+        </div>
+        <div className="vowly-preview-step">
+          <span>03 / WITNESS</span>
+          <b>Be witnessed</b>
+          <small>Squadmates can vouch</small>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 function TruthPreview() {
   return (
     <div className="preview-app preview-truth">
@@ -356,7 +412,7 @@ function ProjectPreview({ kind, name }: { kind: ProjectKind; name: string }) {
     <div className="browser-frame" aria-label={name + " interface preview"}>
       <div className="browser-toolbar">
         <WindowDots />
-        <div className="browser-address"><span className="address-lock">•</span>{kind === "kyrqen" ? "kryqen.vercel.app" : name.toLowerCase().replace(/\s+/g, "") + ".vercel.app"}</div>
+        <div className="browser-address"><span className="address-lock">•</span>{kind === "kyrqen" ? "kryqen.vercel.app" : kind === "vowly" ? "vowly-ochre.vercel.app" : name.toLowerCase().replace(/\s+/g, "") + ".vercel.app"}</div>
         <span className="browser-live"><i /> UI PREVIEW</span>
       </div>
       <div className="browser-canvas">
@@ -365,6 +421,7 @@ function ProjectPreview({ kind, name }: { kind: ProjectKind; name: string }) {
         {kind === "gridpulse" && <GridPulsePreview />}
         {kind === "pace" && <PacePreview />}
         {kind === "foodloop" && <FoodLoopPreview />}
+        {kind === "vowly" && <VowlyPreview />}
         {kind === "truth" && <TruthPreview />}
       </div>
     </div>
@@ -386,7 +443,7 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
         <h3>{project.name}</h3>
         <p className="project-description">{project.description}</p>
-        {project.featured && <p className="project-review-note">Extraction is a first pass. An operator checks the source documents before approving a shipment.</p>}
+        {project.kind === "kyrqen" && <p className="project-review-note">Extraction is a first pass. An operator checks the source documents before approving a shipment.</p>}
         <div className="project-tags" aria-label={project.name + " technology stack"}>
           {project.stack.map((item) => <span className="tag" key={item}>{item}</span>)}
         </div>
@@ -472,7 +529,7 @@ export default function Home() {
         <section className="hero">
           <div className="hero-main">
             <p className="eyebrow"><span className="availability-dot" /> Student developer based in Malaysia</p>
-            <div className="hero-status"><span className="status-pulse" /> Currently building Kyrqen</div>
+            <div className="hero-status"><span className="status-pulse" /> Currently improving VOWLY</div>
             <h1>I build useful things <span>for real people.</span></h1>
             <p className="hero-copy">
               I&apos;m Koglesh R. Murugan, a Form 4 Science stream student in Negeri Sembilan, Malaysia, and an aspiring lawyer. I study Physics, Chemistry, Additional Mathematics and Computer Science. Alongside school, I build web app prototypes and make self-improvement videos through AERO.
@@ -511,8 +568,8 @@ export default function Home() {
                 <strong>Koglesh R. Murugan</strong>
                 <span>Student developer · Malaysia</span>
               </div>
-              <a href="https://kryqen.vercel.app/" target="_blank" rel="noreferrer noopener" className="hero-portrait-link">
-                Building Kyrqen <ExternalArrow />
+              <a href="https://vowly-ochre.vercel.app/" target="_blank" rel="noreferrer noopener" className="hero-portrait-link">
+                Building VOWLY <ExternalArrow />
               </a>
             </figcaption>
           </figure>
@@ -525,7 +582,7 @@ export default function Home() {
               <h2>Projects</h2>
               <p className="section-intro">Products and experiments I&apos;ve been building, with a look at how each one works.</p>
             </div>
-            <span className="section-count">06 featured projects</span>
+            <span className="section-count">07 selected projects</span>
           </div>
 
           <div className="project-grid">

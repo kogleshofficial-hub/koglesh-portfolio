@@ -2164,3 +2164,161 @@ a:hover .external-arrow {
     border-color: #d8d8d8 !important;
   }
 }
+
+/* VOWLY project preview */
+.preview-vowly {
+  color: #e7eadf;
+}
+
+.vowly-preview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 12px;
+}
+
+.vowly-preview-brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #f0f2e9;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+}
+
+.vowly-preview-mark {
+  display: grid;
+  width: 19px;
+  height: 19px;
+  place-items: center;
+  border-radius: 6px;
+  background: #bef264;
+  color: #10130a;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.vowly-preview-kicker {
+  color: rgba(190, 242, 100, 0.78);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 8px;
+  letter-spacing: 0.13em;
+}
+
+.vowly-preview-pill {
+  flex: none;
+  border: 1px solid rgba(190, 242, 100, 0.2);
+  border-radius: 999px;
+  padding: 5px 8px;
+  color: rgba(190, 242, 100, 0.82);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 7px;
+  letter-spacing: 0.08em;
+}
+
+.vowly-preview-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 19px 0 16px;
+}
+
+.vowly-preview-intro strong {
+  display: block;
+  margin-top: 7px;
+  color: #f0f2e9;
+  font-size: 16px;
+  font-weight: 620;
+  letter-spacing: -0.045em;
+}
+
+.vowly-preview-intro small {
+  display: block;
+  margin-top: 4px;
+  color: rgba(231, 234, 223, 0.48);
+  font-size: 9px;
+}
+
+.vowly-preview-private {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(190, 242, 100, 0.16);
+  border-radius: 999px;
+  padding: 6px 8px;
+  color: rgba(190, 242, 100, 0.68);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 7px;
+  letter-spacing: 0.07em;
+}
+
+.vowly-preview-private i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #bef264;
+  box-shadow: 0 0 8px rgba(190, 242, 100, 0.45);
+}
+
+.vowly-preview-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.vowly-preview-step {
+  display: flex;
+  min-width: 0;
+  min-height: 77px;
+  flex-direction: column;
+  gap: 6px;
+  border: 1px solid rgba(190, 242, 100, 0.13);
+  border-radius: 8px;
+  background: linear-gradient(145deg, rgba(190, 242, 100, 0.065), rgba(255, 255, 255, 0.015));
+  padding: 9px;
+}
+
+.vowly-preview-step > span {
+  color: rgba(190, 242, 100, 0.75);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 7px;
+  letter-spacing: 0.08em;
+}
+
+.vowly-preview-step b {
+  color: #e8ebdf;
+  font-size: 9px;
+  font-weight: 620;
+}
+
+.vowly-preview-step small {
+  color: rgba(231, 234, 223, 0.43);
+  font-size: 8px;
+  line-height: 1.4;
+}
+
+@media (max-width: 600px) {
+  .vowly-preview-kicker {
+    display: none;
+  }
+
+  .vowly-preview-intro {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .vowly-preview-flow {
+    gap: 5px;
+  }
+
+  .vowly-preview-step {
+    padding: 7px;
+  }
+}
+

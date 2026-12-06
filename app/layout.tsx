@@ -11,14 +11,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: { default: "Koglesh R. Murugan | Student Developer", template: "%s | Koglesh R. Murugan" },
   description: "Portfolio of Koglesh R. Murugan, a student developer in Malaysia. Explore web apps, practical tools, and experiments built around real problems.",
-  keywords: ["Koglesh R. Murugan", "Koglesh Murugan", "web developer", "software developer", "product builder", "AI builder", "developer portfolio", "Malaysia developer", "GRIDPULSE", "MIRROR", "GRIDPULSE", "PACE", "SYNAPSE", "QueueWise", "BeforeYouGo", "FoodLoop", "One Next Step", "Truth Checker", "AERO", "Java"],
+  keywords: ["Koglesh R. Murugan", "Koglesh Murugan", "web developer", "software developer", "product builder", "AI builder", "developer portfolio", "Malaysia developer", "GRIDPULSE", "MIRROR", "GRIDPULSE", "PACE", "SYNAPSE", "QueueWise", "BeforeYouGo", "FoodLoop", "One Next Step", "Truth Checker", "AERO", "VOWLY", "habit accountability", "squad accountability app", "Java"],
   authors: [{ name: "Koglesh R. Murugan", url: siteUrl }],
   creator: "Koglesh R. Murugan",
   publisher: "Koglesh R. Murugan",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Koglesh R. Murugan | Student Developer",
-    description: "Web apps, practical tools, and personal projects by Koglesh R. Murugan, a student developer in Malaysia. Explore GRIDPULSE, QueueWise, BeforeYouGo, FoodLoop and more.",
+    description: "Web apps, practical tools, and personal projects by Koglesh R. Murugan, a student developer in Malaysia. Explore VOWLY, Kyrqen, GRIDPULSE, QueueWise, FoodLoop and more.",
     type: "website",
     locale: "en_US",
     siteName: "Koglesh R. Murugan",
@@ -42,6 +42,7 @@ const personJsonLd = {
 };
 
 const portfolioProjects = [
+  { "@type": "CreativeWork", name: "VOWLY", url: "https://vowly-ochre.vercel.app/", description: "A small-squad habit-accountability app with daily camera check-ins, private proof storage, and peer witnessing." },
   { "@type": "CreativeWork", name: "MIRROR", url: "https://mirror-simulation-engine.vercel.app", description: "A local simulation tool for testing how changes to demand and capacity affect a workflow." },
   { "@type": "CreativeWork", name: "PACE", url: "https://pace-nu-seven.vercel.app", description: "A study planner that helps students organize deadlines and available time into a weekly plan." },
   { "@type": "CreativeWork", name: "SYNAPSE", url: "https://synapse-7ldp5tfhy-kogleshofficial-hubs-projects.vercel.app", description: "A local-first weekly planner that organizes tasks by effort, priority, and available time." },
