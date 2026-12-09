@@ -18,11 +18,19 @@ export const metadata: Metadata = {
 
 const projects = [
   {
+    name: "VOWLY",
+    description:
+      "A small-squad habit-accountability app built around daily commitments, camera check-ins and peer witnessing. It has been launched on Product Hunt and TinyLaunch; no verified user or retention figures are published.",
+    stack: "Next.js, TypeScript, Supabase, PostgreSQL",
+    live: "https://vowly-ochre.vercel.app/",
+    source: "https://github.com/kogleshofficial-hub/vowly",
+  },
+  {
     name: "Kyrqen",
     description:
       "A freight document workspace for Bills of Lading, Consignment Notes and commercial invoices. It extracts shipment details into draft records, checks container numbers and flags mismatches across documents. A person reviews the source documents before approving a shipment.",
     stack: "Next.js, TypeScript, Supabase, PostgreSQL",
-    live: "https://kryqen.vercel.app/",
+    live: "https://kyrqenpro.vercel.app/",
     source: "https://github.com/kogleshofficial-hub/kyrqen",
   },
   {
