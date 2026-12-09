@@ -12,6 +12,8 @@ type Project = {
   stack: string[];
   live: string;
   github: string;
+  previewDomain: string;
+  validation: string;
   kind: ProjectKind;
   featured?: boolean;
 };
@@ -26,6 +28,8 @@ const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Private Storage", "Vercel"],
     live: "https://vowly-ochre.vercel.app/",
     github: "https://github.com/kogleshofficial-hub/vowly",
+    previewDomain: "vowly-ochre.vercel.app",
+    validation: "Launch milestone: Listed on Product Hunt and TinyLaunch. No verified user or retention figures are published.",
     kind: "vowly",
     featured: true,
   },
@@ -36,8 +40,10 @@ const projects: Project[] = [
     description:
       "An early freight-document workflow prototype exploring how Bills of Lading, Consignment Notes and commercial invoices could be organised into draft shipment records. The project explores document checks and mismatch review. A container check-digit rule and cross-document comparisons flag issues for human review before approval.",
     stack: ["Next.js", "TypeScript", "Supabase RLS", "AI Extraction", "Vercel"],
-    live: "https://kryqen.vercel.app/",
+    live: "https://kyrqenpro.vercel.app/",
     github: "https://github.com/kogleshofficial-hub/kyrqen",
+    previewDomain: "kyrqenpro.vercel.app",
+    validation: "Early prototype: no confirmed live freight-document trials or customs-clearance outcomes are published.",
     kind: "kyrqen",
   },
   {
@@ -47,8 +53,10 @@ const projects: Project[] = [
     description:
       "A small simulation tool for testing how changes in demand and capacity affect a workflow. I kept the model local and repeatable, which makes it easier to test but limits it to the scenarios the model supports.",
     stack: ["Next.js", "React", "TypeScript", "Simulation"],
-    live: "https://mirror-simulation-engine.vercel.app",
+    live: "https://mirror-simulation-engine.vercel.app/",
     github: "https://github.com/kogleshofficial-hub/mirror-simulation-engine",
+    previewDomain: "mirror-simulation-engine.vercel.app",
+    validation: "Test scope: repeatable local scenarios; no external operational benchmark is claimed.",
     kind: "mirror",
   },
   {
@@ -58,8 +66,10 @@ const projects: Project[] = [
     description:
       "A project for reviewing infrastructure data without mixing observed evidence with optional AI analysis. I kept those paths separate so a failed AI request cannot quietly become a made-up result.",
     stack: ["Next.js", "PostgreSQL", "Zod", "Azure"],
-    live: "https://gridpulse-three.vercel.app",
+    live: "https://gridpulse-three.vercel.app/",
     github: "https://github.com/kogleshofficial-hub/GRIDPULSE",
+    previewDomain: "gridpulse-three.vercel.app",
+    validation: "Demo scope: uses simulated telemetry; no live infrastructure deployment or operational result is claimed.",
     kind: "gridpulse",
   },
   {
@@ -69,8 +79,10 @@ const projects: Project[] = [
     description:
       "A study planner that helps students organize deadlines and available time into a practical weekly plan. I chose account-based storage and per-user permissions instead of keeping everything only in the browser.",
     stack: ["Next.js", "React", "TypeScript", "Appwrite"],
-    live: "https://pace-nu-seven.vercel.app",
+    live: "https://pace-nu-seven.vercel.app/",
     github: "https://github.com/kogleshofficial-hub/PACE",
+    previewDomain: "pace-nu-seven.vercel.app",
+    validation: "Milestone: submitted to the CSC Back-to-School Hackathon. No verified student-adoption or study-outcome figures are published.",
     kind: "pace",
   },
   {
@@ -80,8 +92,10 @@ const projects: Project[] = [
     description:
       "A food-rescue app built around a simple problem: surplus food is useful only when someone can find and request it in time. I built the first MVP entirely on a phone, so I kept the early version focused on listings and requests.",
     stack: ["Next.js", "Supabase", "PostgreSQL", "Vercel"],
-    live: "https://food-loop-app.vercel.app",
+    live: "https://food-loop-app.vercel.app/",
     github: "https://github.com/kogleshofficial-hub/FoodLoop",
+    previewDomain: "food-loop-app.vercel.app",
+    validation: "Build milestone: first MVP built entirely on a phone. No verified food-saved or community-adoption figures are published.",
     kind: "foodloop",
   },
   {
@@ -91,8 +105,10 @@ const projects: Project[] = [
     description:
       "A web app for examining online claims and reviewing the sources behind them. I chose to show evidence and context rather than present a confident verdict without an explanation.",
     stack: ["Next.js", "TypeScript", "AI", "Evidence"],
-    live: "https://truth-checker-app.vercel.app",
+    live: "https://truth-checker-app.vercel.app/",
     github: "https://github.com/kogleshofficial-hub/truth-checker",
+    previewDomain: "truth-checker-app.vercel.app",
+    validation: "Validation status: claim-review prototype; no independent accuracy benchmark is published.",
     kind: "truth",
   },
 ];
@@ -101,7 +117,7 @@ const moreProjects = [
   {
     name: "SYNAPSE",
     description: "A local-first planner that turns tasks, deadlines, and available time into a weekly plan.",
-    live: "https://synapse-7ldp5tfhy-kogleshofficial-hubs-projects.vercel.app",
+    live: "https://synapse-one-ebon.vercel.app/",
     github: "https://github.com/kogleshofficial-hub/synapse",
     stack: "Next.js · TypeScript · Local storage",
   },
@@ -128,7 +144,7 @@ const moreProjects = [
   },
   {
     name: "AERO-01",
-    description: "A physical engineering proof-of-concept exploring how a four-point elastic suspension changes the movement of an inner container. Built with household materials and documented through preliminary testing.",
+    description: "A physical proof-of-concept built with household materials. The inner container was revised from about 12.5–13 × 14.5–15 × 22 cm to 9 × 9 × 3.5 cm to create clearance. In one preliminary comparison, observed displacement changed from 15 cm without suspension to about 3 cm with four-point suspension (80% lower in that comparison, not a measured vibration reduction).",
     live: "/hardware/aero-01",
     github: undefined,
     stack: "Physical engineering · Experimental Physics · Elastic suspension",
@@ -407,12 +423,12 @@ function TruthPreview() {
   );
 }
 
-function ProjectPreview({ kind, name }: { kind: ProjectKind; name: string }) {
+function ProjectPreview({ kind, name, domain }: { kind: ProjectKind; name: string; domain: string }) {
   return (
     <div className="browser-frame" aria-label={name + " interface preview"}>
       <div className="browser-toolbar">
         <WindowDots />
-        <div className="browser-address"><span className="address-lock">•</span>{kind === "kyrqen" ? "kryqen.vercel.app" : kind === "vowly" ? "vowly-ochre.vercel.app" : name.toLowerCase().replace(/\s+/g, "") + ".vercel.app"}</div>
+        <div className="browser-address"><span className="address-lock">•</span>{domain}</div>
         <span className="browser-live"><i /> UI PREVIEW</span>
       </div>
       <div className="browser-canvas">
@@ -432,7 +448,7 @@ function ProjectCard({ project }: { project: Project }) {
   return (
     <article className={"project-card" + (project.featured ? " project-card-featured" : "")}>
       <div className="project-visual">
-        <ProjectPreview kind={project.kind} name={project.name} />
+        <ProjectPreview kind={project.kind} name={project.name} domain={project.previewDomain} />
       </div>
       <div className="project-content">
         <div className="project-meta">
@@ -443,7 +459,7 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
         <h3>{project.name}</h3>
         <p className="project-description">{project.description}</p>
-        {project.kind === "kyrqen" && <p className="project-review-note">Extraction is a first pass. An operator checks the source documents before approving a shipment.</p>}
+        <p className="project-review-note">{project.validation}</p>
         <div className="project-tags" aria-label={project.name + " technology stack"}>
           {project.stack.map((item) => <span className="tag" key={item}>{item}</span>)}
         </div>
@@ -622,6 +638,38 @@ export default function Home() {
                 I’m a student in Malaysia with a long-term goal of becoming a lawyer. I’m particularly interested in criminal law, cybercrime and digital evidence, and in how technology affects the way facts are investigated and presented. I still enjoy building software, but I see that experience as a useful perspective I can bring to law rather than the career I’m aiming for. Outside school, I train in Taekwondo and run AERO, my self-improvement YouTube project.
               </p>
             </div>
+          </div>
+
+          <section className="profile-highlights" aria-labelledby="profile-highlights-title">
+            <div className="profile-highlights-heading">
+              <div>
+                <p className="section-kicker">Academic & leadership highlights</p>
+                <h3 id="profile-highlights-title">Learning, competing and contributing.</h3>
+              </div>
+              <a className="profile-highlights-link" href="/scholarship">View full scholarship profile <ExternalArrow /></a>
+            </div>
+            <div className="profile-highlights-grid">
+              <article>
+                <span>ACADEMICS</span>
+                <strong>Form 4 · Science stream</strong>
+                <p>Physics, Chemistry, Additional Mathematics and Computer Science. Preparing for SPM 2027.</p>
+              </article>
+              <article>
+                <span>TAEKWONDO</span>
+                <strong>International podium finishes</strong>
+                <p>Gold · India 2024 / Bronze · Korea 2025 / 2nd Dan Black Belt.</p>
+              </article>
+              <article>
+                <span>LEADERSHIP & SERVICE</span>
+                <strong>Scouts · STEM Club · PRS</strong>
+                <p>Pengakap Kawad Kaki team placed second at state level in 2026.</p>
+              </article>
+            </div>
+          </section>
+
+          <div className="learning-next">
+            <p className="learning-next-label">WHAT I’M LEARNING NEXT</p>
+            <p>Preparing for SPM 2027 while learning how cybercrime, digital evidence and law intersect. On the building side, I’m improving how I test projects with people and document what actually changes.</p>
           </div>
 
           <div className="story-grid">
