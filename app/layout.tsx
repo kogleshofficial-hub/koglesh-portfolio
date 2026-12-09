@@ -9,8 +9,8 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "Koglesh R. Murugan | Student Developer", template: "%s | Koglesh R. Murugan" },
-  description: "Portfolio of Koglesh R. Murugan, a student developer in Malaysia. Explore web apps, practical tools, and experiments built around real problems.",
+  title: { default: "Koglesh R. Murugan | Student, Builder & Aspiring Lawyer", template: "%s | Koglesh R. Murugan" },
+  description: "Portfolio of Koglesh R. Murugan, a Malaysian student, independent builder and aspiring lawyer interested in criminal law, cybercrime and digital evidence.",
   keywords: ["Koglesh R. Murugan", "Koglesh Murugan", "web developer", "software developer", "product builder", "AI builder", "developer portfolio", "Malaysia developer", "GRIDPULSE", "MIRROR", "GRIDPULSE", "PACE", "SYNAPSE", "QueueWise", "BeforeYouGo", "FoodLoop", "One Next Step", "Truth Checker", "AERO", "VOWLY", "habit accountability", "squad accountability app", "Java"],
   authors: [{ name: "Koglesh R. Murugan", url: siteUrl }],
   creator: "Koglesh R. Murugan",
@@ -35,17 +35,18 @@ const personJsonLd = {
   "@id": `${siteUrl}/#person`,
   name: "Koglesh R. Murugan",
   url: siteUrl,
-  jobTitle: "Developer, Builder & Creator",
-  description: "Student developer in Malaysia building web apps, practical tools, and personal projects.",
+  jobTitle: "Student, Independent Builder & Aspiring Lawyer",
+  description: "A Malaysian student interested in law, cybercrime and digital evidence who builds independent software projects.",
   sameAs: ["https://github.com/kogleshofficial-hub", "https://www.linkedin.com/in/koglesh-r-murugan-020450430/", "https://www.youtube.com/@ItsAero_Official"],
   knowsAbout: ["Web development", "Artificial intelligence", "Product design", "User interface design", "Software development", "Supabase", "PostgreSQL", "Next.js", "Azure", "Content creation"],
 };
 
 const portfolioProjects = [
   { "@type": "CreativeWork", name: "VOWLY", url: "https://vowly-ochre.vercel.app/", description: "A small-squad habit-accountability app with daily camera check-ins, private proof storage, and peer witnessing." },
-  { "@type": "CreativeWork", name: "MIRROR", url: "https://mirror-simulation-engine.vercel.app", description: "A local simulation tool for testing how changes to demand and capacity affect a workflow." },
+  { "@type": "CreativeWork", name: "Kyrqen", url: "https://kyrqenpro.vercel.app/", description: "A freight-document workflow prototype for draft records, checks and human review." },
+  { "@type": "CreativeWork", name: "MIRROR", url: "https://mirror-simulation-engine.vercel.app/", description: "A local simulation tool for testing how changes to demand and capacity affect a workflow." },
   { "@type": "CreativeWork", name: "PACE", url: "https://pace-nu-seven.vercel.app", description: "A study planner that helps students organize deadlines and available time into a weekly plan." },
-  { "@type": "CreativeWork", name: "SYNAPSE", url: "https://synapse-7ldp5tfhy-kogleshofficial-hubs-projects.vercel.app", description: "A local-first weekly planner that organizes tasks by effort, priority, and available time." },
+  { "@type": "CreativeWork", name: "SYNAPSE", url: "https://synapse-one-ebon.vercel.app/", description: "A local-first weekly planner that organizes tasks by effort, priority, and available time." },
   { "@type": "CreativeWork", name: "GRIDPULSE", url: "https://gridpulse-three.vercel.app", description: "A tool for reviewing infrastructure data while keeping observed evidence separate from optional AI analysis." },
   { "@type": "CreativeWork", name: "QueueWise", url: "https://queuewise-app.vercel.app", description: "A community queue tracker built around recent reports and clear waiting-time estimates." },
   { "@type": "CreativeWork", name: "BeforeYouGo", url: "https://beforeyougo-gray.vercel.app", description: "A browser-based checklist tool for getting ready before visits, travel, and important tasks." },
