@@ -770,7 +770,7 @@ export default function Home() {
             <span>Koglesh R. Murugan</span>
           </a>
           <p>Personal projects and experiments. Features may change as I keep working on them.</p>
-          <span>© 2026</span>
+          <span>© 2027</span>
         </footer>
       </div>
     </main>
